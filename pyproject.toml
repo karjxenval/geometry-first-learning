@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "form-law-learning"
+version = "0.1.0"
+description = "Reusable research software for geometry-first / Form-Law Learning under low-label regimes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Ronald Katende"}
+]
+keywords = ["geometry-first learning", "low-label learning", "representation learning", "scientific machine learning", "V-GIB"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "matplotlib>=3.6",
+  "scikit-learn>=1.2",
+]
+
+[project.optional-dependencies]
+torch = ["torch", "torchvision", "pillow", "h5py"]
+dev = ["pytest", "ruff", "black"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+src = ["src", "scripts", "examples", "tests"]
+
+[tool.black]
+line-length = 100

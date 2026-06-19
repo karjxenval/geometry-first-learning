@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0
+  },
+  "seed": 13,
+  "label_frac": 0.1,
+  "wall_seconds": 4.043778985999779
+}

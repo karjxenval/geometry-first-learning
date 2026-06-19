@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Form--Law Learning: geometry-first learning under low-label regimes"
+message: "If you use this repository, please cite the software release and related manuscript."
+type: software
+authors:
+  - family-names: Katende
+    given-names: Ronald
+version: 0.1.0
+date-released: 2026-06-19
+license: MIT
+repository-code: "https://github.com/karjxenval/form-law-learning"
+keywords:
+  - geometry-first learning
+  - low-label learning
+  - representation learning
+  - scientific machine learning
+  - V-GIB

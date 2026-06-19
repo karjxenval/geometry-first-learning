@@ -1,0 +1,3 @@
+method,dataset,seed,label_frac,n_labeled,test_acc,test_f1,test_auc,latent_participation_ratio,latent_knn_smoothness
+data_first_logreg,breast_cancer,13,0.1,43,0.965034965034965,0.9720670391061452,0.9953878406708596,4.132288346177595,12.526023640196184
+geometry_first_pca_logreg,breast_cancer,13,0.1,43,0.951048951048951,0.9613259668508287,0.9955974842767296,3.5160299936833366,9.435918201047551
